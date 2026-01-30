@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@theme {
+  --animate-marquee: marquee 15s linear infinite forwards;
+  --animate-marquee2: marquee2 25s linear infinite;
+  @keyframes marquee {
+    0% {
+      transform: translateY(0%);
+    }
+    100% {
+      transform: translateY(-50%);
+    }
+  }
+  @keyframes marquee2 {
+    0% {
+      transform: translateY(0%);
+    }
+    100% {
+      transform: translateY(-100%);
+    }
+  }
+}

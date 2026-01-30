@@ -51,12 +51,12 @@ const ServiceSection = () => {
               return (
                 <a
                   key={index}
-                  className="flex flex-row justify-between py-[16px] items-center w-full gap-[32px] border-b-[1px] border-[#bbb9b5] group lg:hover:bg-[#f5f3f0] lg:hover:p-[16px] hover:transition-all ease-in duration-300"
+                  className="flex flex-row justify-between py-[16px] h-[132px] hover:h-[220px] items-center w-full gap-[32px] border-b-[1px] border-[#bbb9b5] group lg:hover:bg-[#f5f3f0] transition-all ease-in duration-400 hover:p-16"
                   href="#"
                 >
                   <div className=" flex items-center gap-[32px]">
                     <img
-                      className="hidden w-0 h-full rounded-[8px] h-full md:flex lg:group-hover:w-[250px] transition-all ease-in duration-300"
+                      className="hidden w-0 h-0 rounded-[8px] h-full md:flex lg:group-hover:w-[250px] lg:group-hover:h-full transition-all ease-in duration-400"
                       src={data.image}
                       alt=""
                     />

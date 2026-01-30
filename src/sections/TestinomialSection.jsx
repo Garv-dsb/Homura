@@ -26,16 +26,16 @@ const TestinomialSection = () => {
 
   return (
     <div className="bg-[#f5f3f0] py-[96px] min-h-[100vh] md:py-[128px] lg:py-[96px] ">
-      <div className="px-[16px] ">
-        <div className="flex flex-row gap-[64px] ">
+      <div className="px-[16px] md:px-[32px] lg:px-[64px]">
+        <div className="flex flex-col gap-[64px] md:gap-[96px] lg:flex-row">
           {/* Text  */}
-          <div className="flex flex-col items-start gap-[32px]">
+          <div className="flex flex-col items-start gap-[32px] lg:w-[50%]">
             {/* Heading  */}
             <div className="text-[#081010] text-[#16px] leading-[1.3] font-[400] uppercase">
               Testimonial
             </div>
             {/* Title  */}
-            <h2 className="text-[#081010] text-[36px] leading-[1.1] font-[400]">
+            <h2 className="text-[#081010] text-[36px] leading-[1.1] font-[400] md:text-[48px] lg:text-[56px]">
               Trusted by Clients Across Real Estate Projects
             </h2>
             {/* description  */}
@@ -47,20 +47,59 @@ const TestinomialSection = () => {
           </div>
 
           {/* Animation Cards  */}
-
-          <div className="flex flex-col gap-[16px] justify-start w-full overflow-clip items-stretch">
-            <div className="relative flex flex-col max-h-full ">
-              <div className="flex flex-col min-h-full gap-[16px] ">
+          <div className="flex flex-col gap-[16px] justify-start w-full overflow-clip items-stretch lg:w-[50%]">
+            <div className="relative flex flex-col max-h-full w-full md:flex-row gap-[16px] md:flex-wrap">
+              <div className="flex flex-col min-h-full gap-[16px] md:animate-marquee lg:animate-marquee md:w-[48%] md:text-wrap">
                 {cardData.map((data, index) => {
                   return (
                     <div
                       key={index}
-                      className="bg-[#fefcf8] p-[16px] flex flex-col space-between h-[100%] gap-[64px] "
-                    ></div>
+                      className="bg-[#fefcf8] p-[16px] flex flex-col justify-between h-[100%] gap-[64px] "
+                    >
+                      <p className="text-[#081010] text-[22px] leading-[1.1] font-[400]">
+                        {data.text}
+                      </p>
+
+                      <div className="flex justify-start gap-[16px] ">
+                        <div className="flex justify-start flex-col gap-[8px] ">
+                          <div className="text-[#081010] text-[22px] leading-[1.1] font-[400]">
+                            {data.author}
+                          </div>
+                          <div className="text-[#3a4140] text-[16px] leading-[1.3] font-[400]">
+                            {data.designation}
+                          </div>
+                        </div>
+                      </div>
+                    </div>
                   );
                 })}
               </div>
-              <div></div>
+
+              <div className="hidden flex flex-col min-h-full gap-[16px]  md:top-0 md:animate-marquee2 lg:animate-marquee2  md:flex md:w-[45%] md:text-wrap">
+                {cardData.map((data, index) => {
+                  return (
+                    <div
+                      key={index}
+                      className="bg-[#fefcf8] p-[16px] flex flex-col justify-between h-[100%] gap-[64px] "
+                    >
+                      <p className="text-[#081010] text-[22px] leading-[1.1] font-[400]">
+                        {data.text}
+                      </p>
+
+                      <div className="flex justify-start gap-[16px] ">
+                        <div className="flex justify-start flex-col gap-[8px] ">
+                          <div className="text-[#081010] text-[22px] leading-[1.1] font-[400]">
+                            {data.author}
+                          </div>
+                          <div className="text-[#3a4140] text-[16px] leading-[1.3] font-[400]">
+                            {data.designation}
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
             </div>
           </div>
         </div>
